@@ -86,6 +86,36 @@
    "Review",
    "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/",
    "0001652044-26-000091"
+  ],
+  [
+   "VYLR",
+   "Vylor",
+   "2026-11-10",
+   "NT 10-Q",
+   "report filed late",
+   "Serious",
+   "https://www.sec.gov/Archives/edgar/data/2128626/000119312526455591/",
+   "0001193125-26-455591"
+  ],
+  [
+   "AVRX",
+   "NextCure",
+   "2026-11-20",
+   "8-K",
+   "listing notice",
+   "Review",
+   "https://www.sec.gov/Archives/edgar/data/1661059/000110465926130409/",
+   "0001104659-26-130409"
+  ],
+  [
+   "MKTX",
+   "Marketaxess",
+   "2026-12-18",
+   "8-K",
+   "listing notice",
+   "Review",
+   "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/",
+   "0001193125-26-502190"
   ]
  ]
 }

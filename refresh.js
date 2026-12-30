@@ -77,6 +77,10 @@ async function main() {
       }
     }
     const s = snapshot(flatten(j), today);
+    if (s && who[cik][3]) {                   // fourth value in companies.json: the SEC share count cannot be used as it is
+      ['Shares (m)', 'Diluted shares (m)', 'Diluted shares, year earlier (m)'].forEach(k => delete s.fields[k]);   // the sheet keeps its own count
+      if (who[cik][3] === 'x' && s.status === 'Scored') s.status = 'Not scored: share count needs checking';
+    }
     if (s) db.reports[cik] = { ticker: who[cik][1], updated: today, status: s.status, fields: s.fields };
   }
   db.queue = left;
