@@ -1,8 +1,39 @@
 {
- "reportsThrough": "2026-12-28",
- "filingsThrough": "2026-12-30",
+ "reportsThrough": "2026-12-30",
+ "filingsThrough": "2026-12-31",
  "queue": [],
  "reports": {
+  "320187": {
+   "ticker": "NKE",
+   "updated": "2026-12-31",
+   "status": "Scored",
+   "fields": {
+    "Period end": "2026-11-30",
+    "Report filed": "2026-12-30",
+    "Revenue": 44487,
+    "Revenue, year earlier": 46513,
+    "Operating income": 3693,
+    "Net income": 2844,
+    "Operating cash flow": 2618,
+    "Capital spending": 609,
+    "Stock compensation": 659,
+    "Depreciation": 750,
+    "Interest expense": null,
+    "Dividends paid": 2445,
+    "Net buybacks": 0,
+    "Total assets": 36878,
+    "Total assets, year earlier": 37787,
+    "Equity": 15557,
+    "Debt": 6863,
+    "Cash and investments": 5623,
+    "Other claims": 0,
+    "Gross profit": 19220,
+    "Shares (m)": 1487.1,
+    "Diluted shares (m)": 1487.1,
+    "Diluted shares, year earlier (m)": 1481,
+    "3-yr cash conversion": 0.975
+   }
+  },
   "717954": {
    "ticker": "UNF",
    "updated": "2026-12-30",
@@ -116,6 +147,16 @@
    "Review",
    "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/",
    "0001193125-26-502190"
+  ],
+  [
+   "VRNS",
+   "Varonis Systems",
+   "2026-12-30",
+   "8-K",
+   "debt accelerated, listing notice",
+   "Review",
+   "https://www.sec.gov/Archives/edgar/data/1361113/000121390026134057/",
+   "0001213900-26-134057"
   ]
  ]
 }
